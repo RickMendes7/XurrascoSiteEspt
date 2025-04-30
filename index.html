@@ -233,34 +233,43 @@
 <section id="galeria" class="p-5 bg-light">
 
  
-  <section id="videos" class="p-5 bg-dark text-white">
+  <section id="video-galeria" class="p-5 bg-dark text-white">
     <div class="container">
-      <h2 class="text-center mb-4" data-aos="fade-up">Espetinhos em Ação</h2>
-      <div class="row g-4">
-        
-        <!-- Vídeo 1 - YouTube -->
-        <div class="col-md-4" data-aos="zoom-in">
-          <div class="ratio ratio-16x9">
-            <iframe src="https://www.youtube.com/embed/SUA_ID_DO_VIDEO" title="Espetinho 1" allowfullscreen></iframe>
+      <h2 class="text-center mb-4" data-aos="fade-up">🔥 Espetinhos em Ação</h2>
+  
+      <div id="carouselVideos" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+  
+          <div class="carousel-item active">
+            <video class="d-block w-100 rounded" controls muted>
+              <source src="videos/espetinho1.mp4" type="video/mp4">
+              Seu navegador não suporta vídeos.
+            </video>
           </div>
+  
+          <div class="carousel-item">
+            <video class="d-block w-100 rounded" controls muted>
+              <source src="videos/espetinho2.mp4" type="video/mp4">
+              Seu navegador não suporta vídeos.
+            </video>
+          </div>
+  
+          <div class="carousel-item">
+            <video class="d-block w-100 rounded" controls muted>
+              <source src="videos/espetinho3.mp4" type="video/mp4">
+              Seu navegador não suporta vídeos.
+            </video>
+          </div>
+  
         </div>
   
-        <!-- Vídeo 2 - Local -->
-        <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
-          <video controls class="w-100 rounded shadow">
-            <source src="videos/espetinho1.mp4" type="video/mp4">
-            Seu navegador não suporta vídeos.
-          </video>
-        </div>
-  
-        <!-- Vídeo 3 - Local -->
-        <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
-          <video controls class="w-100 rounded shadow">
-            <source src="videos/espetinho2.mp4" type="video/mp4">
-            Seu navegador não suporta vídeos.
-          </video>
-        </div>
-  
+        <!-- Controles do carrossel -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselVideos" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselVideos" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
       </div>
     </div>
   </section>
